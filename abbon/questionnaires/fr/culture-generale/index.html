@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -40,11 +43,33 @@
     <p>Histoire et géographie (capitales qui ont déménagé : Abuja, Astana, Brasília, Nusantara… ; d'où viennent nos lettres), astronomie (les étrangetés de la Lune, étoiles, planètes et galaxies, système solaire et lumière), histoire de l'atome et des éléments chimiques, physique et chimie de tous les jours, le corps humain, et vie quotidienne (propane ou butane, induction, safran, pichet ou carafe…). Avec des fiches de révision. Volcans, magnétisme et animaux sont dans le module Nature. D'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat).</p>
     <p class="muted">version 3.0.1 · 11 QCM · 123 questions · 5 fiches de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-culture-generale-3.0.1.qcm" download>Télécharger <span class="muted-on-button">51 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-culture-generale-3.0.1.qcm" download>Télécharger <span class="muted-on-button">51 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-culture-generale-3.0.1.qcm" aria-label="Copier le lien de Culture générale">Copier le lien</button>
+  </div>
 </li>
 </ul>
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>
 </body>
 </html>

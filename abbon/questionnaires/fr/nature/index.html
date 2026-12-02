@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -40,7 +43,10 @@
     <p>Culture générale sur les animaux : records, gestation, mammifère qui pond, koala, poulpe, musaraigne étrusque, sommeil du canard, faucon pèlerin, régénération ; les petites bêtes de la litière. Avec une fiche de révision. Litière d'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat).</p>
     <p class="muted">version 0.6.0 · 2 QCM · 26 questions · 1 fiche de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-nature-animaux-0.6.0.qcm" download>Télécharger <span class="muted-on-button">10 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-nature-animaux-0.6.0.qcm" download>Télécharger <span class="muted-on-button">10 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-nature-animaux-0.6.0.qcm" aria-label="Copier le lien de Nature : animaux étonnants">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -48,7 +54,10 @@
     <p>Culture générale sur les arbres : reconnaître les arbres et arbustes des haies et des forêts (chênes, sureaux, viornes, bourdaine, nerprun, camérisier ; chalarose du frêne et graphiose de l'orme ; dormance et semis ; bois qui résistent dehors) ; la biologie des arbres (tissus du tronc, cambium et greffe, montée de la sève, embolie, mycorhizes, bourgeons et croissance, couleurs d'automne, dormance, pollinisation, fruits, galles, longévité). Avec des fiches de révision.</p>
     <p class="muted">version 0.6.0 · 5 QCM · 57 questions · 2 fiches de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-nature-arbres-0.6.0.qcm" download>Télécharger <span class="muted-on-button">31 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-nature-arbres-0.6.0.qcm" download>Télécharger <span class="muted-on-button">31 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-nature-arbres-0.6.0.qcm" aria-label="Copier le lien de Nature : arbres et haies">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -56,7 +65,10 @@
     <p>Culture générale sur la Terre : familles de roches (marbre, ardoise, craie, gypse, argile…), minerais et mines de France ; temps géologiques et paysages de la France (chaîne hercynienne, Alpes et Pyrénées, Bassin parisien, lac de Beauce, mer des faluns, Limagne) ; fossiles ; volcans ; aimants et boussoles. Avec une fiche de révision. Volcans et aimants d'après des dossiers de science-ecole.fr (Alain Robert, Jeannette Jarlan, Raymond Piolat).</p>
     <p class="muted">version 0.6.0 · 4 QCM · 47 questions · 1 fiche de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-nature-geologie-0.6.0.qcm" download>Télécharger <span class="muted-on-button">23 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-nature-geologie-0.6.0.qcm" download>Télécharger <span class="muted-on-button">23 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-nature-geologie-0.6.0.qcm" aria-label="Copier le lien de Nature : géologie">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -64,11 +76,33 @@
     <p>Culture générale sur la mer et ses habitants : plancton, chaînes alimentaires, méduses, coraux, cténaires, éponges, étoiles de mer et oursins, seiches et cônes, ascidies, salpes et pyrosomes, drôles d'alliances. Avec une fiche de révision.</p>
     <p class="muted">version 0.6.0 · 4 QCM · 42 questions · 1 fiche de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-nature-mer-0.6.0.qcm" download>Télécharger <span class="muted-on-button">22 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-nature-mer-0.6.0.qcm" download>Télécharger <span class="muted-on-button">22 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-nature-mer-0.6.0.qcm" aria-label="Copier le lien de Nature : la mer">Copier le lien</button>
+  </div>
 </li>
 </ul>
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>
 </body>
 </html>

@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -40,7 +43,10 @@
     <p>Révision du bac, parties biologiques du programme : génétique et évolution (méiose, brassages, complexification des génomes), de la plante sauvage à la plante domestiquée, corps humain et santé (réflexes, cerveau, muscle et énergie, stress). Version pilote : 36 questions et leurs fiches.</p>
     <p class="muted">version 0.1.0 · 3 QCM · 36 questions · 3 fiches de révision · niveau terminale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-svt-0.1.0.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-svt-0.1.0.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-svt-0.1.0.qcm" aria-label="Copier le lien de Biologie, SVT spécialité terminale">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -48,7 +54,10 @@
     <p>Comprendre l'énergie nucléaire : le noyau et la radioactivité ; la fission, les réacteurs d'aujourd'hui et les neutrons rapides (Superphénix, ASTRID, Natrium) ; le thorium, « l'atome vert », ses promesses et ses limites ; les réacteurs à sels fondus, de l'expérience d'Oak Ridge au réacteur chinois de Wuwei ; la fusion (ITER, EAST, BEST). Avec une fiche de révision par thème.</p>
     <p class="muted">version 0.2.0 · 5 QCM · 63 questions · 5 fiches de révision · niveau lycée · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-energie-nucleaire-0.2.0.qcm" download>Télécharger <span class="muted-on-button">34 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-energie-nucleaire-0.2.0.qcm" download>Télécharger <span class="muted-on-button">34 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-energie-nucleaire-0.2.0.qcm" aria-label="Copier le lien de Énergie nucléaire : de l'atome à la fusion">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -56,7 +65,10 @@
     <p>Entraînement sur les trois thèmes du tronc commun : science, climat et société ; le futur des énergies ; une histoire du vivant (biodiversité, évolution, démographie, intelligence artificielle). Version pilote : 36 questions et leurs fiches de révision.</p>
     <p class="muted">version 0.1.0 · 3 QCM · 36 questions · 3 fiches de révision · niveau terminale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-enseignement-scientifique-0.1.0.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-enseignement-scientifique-0.1.0.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-enseignement-scientifique-0.1.0.qcm" aria-label="Copier le lien de Enseignement scientifique, terminale générale">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -64,7 +76,10 @@
     <p>Révisions : nombres complexes, arithmétique, matrices et graphes ; niveaux bases, approfondissement et expert, 90 questions et leurs fiches de révision.</p>
     <p class="muted">version 0.4.1 · 9 QCM · 90 questions · 3 fiches de révision · niveau terminale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-maths-expertes-0.4.1.qcm" download>Télécharger <span class="muted-on-button">37 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-maths-expertes-0.4.1.qcm" download>Télécharger <span class="muted-on-button">37 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-maths-expertes-0.4.1.qcm" aria-label="Copier le lien de Maths expertes, terminale">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -72,7 +87,10 @@
     <p>Révisions du bac : suites, fonctions, calcul intégral, probabilités (niveaux bases, approfondissement et expert), géométrie dans l'espace, logique et raisonnement, algorithmique et méthodes numériques ; 152 questions et leurs fiches de révision. Les trois dernières rubriques, communes au programme de 2019 et à celui qui entre en vigueur en terminale à la rentrée 2027, préparent aussi ce nouveau programme.</p>
     <p class="muted">version 0.5.1 · 15 QCM · 152 questions · 7 fiches de révision · niveau terminale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-maths-specialite-0.5.1.qcm" download>Télécharger <span class="muted-on-button">59 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-maths-specialite-0.5.1.qcm" download>Télécharger <span class="muted-on-button">59 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-maths-specialite-0.5.1.qcm" aria-label="Copier le lien de Maths spécialité, terminale">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -80,11 +98,33 @@
     <p>Révisions du bac : matière, mouvement, ondes et signaux, énergie (niveaux bases, approfondissement et expert), mécanique des fluides ; 134 questions et leurs fiches de révision.</p>
     <p class="muted">version 0.9.1 · 13 QCM · 134 questions · 5 fiches de révision · niveau terminale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-physique-chimie-0.9.1.qcm" download>Télécharger <span class="muted-on-button">64 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-physique-chimie-0.9.1.qcm" download>Télécharger <span class="muted-on-button">64 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-physique-chimie-0.9.1.qcm" aria-label="Copier le lien de Physique-chimie, terminale spécialité">Copier le lien</button>
+  </div>
 </li>
 </ul>
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>
 </body>
 </html>

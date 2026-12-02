@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -38,7 +41,9 @@
 </ul>
 
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+
 </body>
 </html>

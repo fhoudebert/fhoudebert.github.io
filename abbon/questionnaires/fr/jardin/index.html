@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -40,7 +43,10 @@
     <p>Pour le jardinier amateur : la vigne (cépages résistants, phylloxéra, hybrides interdits) ; la photosynthèse C3 et C4 au potager. Avec une fiche de révision par thème.</p>
     <p class="muted">version 0.4.0 · 2 QCM · 21 questions · 2 fiches de révision · niveau loisir · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-jardin-0.4.0.qcm" download>Télécharger <span class="muted-on-button">13 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-jardin-0.4.0.qcm" download>Télécharger <span class="muted-on-button">13 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-jardin-0.4.0.qcm" aria-label="Copier le lien de Jardin : vigne et potager">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -48,19 +54,44 @@
     <p>Pour l'éleveur amateur : la vie de la ruche (reine, ouvrières, varroa, frelon asiatique, du nectar au miel) ; poules et canes pondeuses (couvaison, poussins, ponte, parasites). Avec une fiche de révision par thème.</p>
     <p class="muted">version 0.4.0 · 2 QCM · 30 questions · 2 fiches de révision · niveau loisir · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-elevage-0.4.0.qcm" download>Télécharger <span class="muted-on-button">16 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-elevage-0.4.0.qcm" download>Télécharger <span class="muted-on-button">16 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-elevage-0.4.0.qcm" aria-label="Copier le lien de Petits élevages : ruche et basse-cour">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
     <h2>Un verger insolite</h2>
     <p>Pour le jardinier amateur : un verger insolite (asiminier, jujubier, camérisier, yuzu, feijoa, grenadier…), figuier et son blastophage, fruits sauvages comestibles, zones de rusticité. Avec une fiche de révision.</p>
-    <p class="muted">version 0.4.0 · 3 QCM · 34 questions · 1 fiche de révision · niveau loisir · licence CC-BY-NC-SA-4.0</p>
+    <p class="muted">version 0.4.1 · 3 QCM · 34 questions · 1 fiche de révision · niveau loisir · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-verger-0.4.0.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-verger-0.4.1.qcm" download>Télécharger <span class="muted-on-button">18 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-verger-0.4.1.qcm" aria-label="Copier le lien de Un verger insolite">Copier le lien</button>
+  </div>
 </li>
 </ul>
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>
 </body>
 </html>

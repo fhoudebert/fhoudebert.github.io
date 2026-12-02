@@ -25,6 +25,9 @@
   a.get { white-space: nowrap; text-decoration: none; background: var(--accent); color: var(--bg); padding: .45rem .9rem; border-radius: .4rem; font-weight: 600; }
   a.get:hover, a.get:focus-visible { filter: brightness(1.1); }
   .muted-on-button { font-weight: 400; opacity: .85; }
+  .actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+  button.copy { font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; color: var(--accent); background: transparent; border: 1px solid var(--accent); padding: .4rem .8rem; border-radius: .4rem; }
+  button.copy:hover, button.copy:focus-visible { background: var(--line); }
   footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
 </style>
 </head>
@@ -40,7 +43,10 @@
     <p>Prépositions, temps, verbes, faux amis et structures de phrase : les erreurs typiques des francophones, du niveau B1 au C1 (TOEIC, Cambridge). Version pilote : 150 questions et leurs fiches de révision.</p>
     <p class="muted">version 0.1.0 · 15 QCM · 150 questions · 5 fiches de révision · niveau B1-C1 · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-anglais-grammaire-0.1.0.qcm" download>Télécharger <span class="muted-on-button">49 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-anglais-grammaire-0.1.0.qcm" download>Télécharger <span class="muted-on-button">49 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-anglais-grammaire-0.1.0.qcm" aria-label="Copier le lien de Anglais : grammaire et pièges des francophones">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -48,7 +54,10 @@
     <p>Prétérit, participe passé et sens des verbes irréguliers les plus fréquents. Version pilote : 23 verbes, 60 questions à cocher, à saisir ou à compléter.</p>
     <p class="muted">version 0.3.0 · 6 QCM · 60 questions · 1 fiche de révision · niveau collège-lycée · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-anglais-verbes-0.3.0.qcm" download>Télécharger <span class="muted-on-button">25 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-anglais-verbes-0.3.0.qcm" download>Télécharger <span class="muted-on-button">25 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-anglais-verbes-0.3.0.qcm" aria-label="Copier le lien de Anglais : verbes irréguliers">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -56,7 +65,10 @@
     <p>Faux amis, ser ou estar, subjonctif, passé simple ou imparfait, expressions idiomatiques : les erreurs typiques des francophones, niveau A2 à B2. Version pilote : 31 questions et leurs fiches de révision.</p>
     <p class="muted">version 0.1.0 · 3 QCM · 31 questions · 3 fiches de révision · niveau A2-B2 · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-espagnol-0.1.0.qcm" download>Télécharger <span class="muted-on-button">12 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-espagnol-0.1.0.qcm" download>Télécharger <span class="muted-on-button">12 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-espagnol-0.1.0.qcm" aria-label="Copier le lien de Espagnol : pièges des francophones">Copier le lien</button>
+  </div>
 </li>
 <li>
   <div class="info">
@@ -64,11 +76,33 @@
     <p>Le travail et l'instrument à trois pieux, le capital et le cheptel, le cafard et le mouchard, l'abricot qui a fait le tour de la Méditerranée, le jean venu de Gênes : l'histoire surprenante de mots de tous les jours. Et les mots anciens sans équivalent moderne, à connaître pour lire les textes d'autrefois : palefroi, destrier, ost, banalités, maille, aloi, hue et dia, et les deux cas de l'ancien français (sire et seigneur, pâtre et pasteur, gars et garçon)… Enfin, les noms de lieux : Plessis, Ferté, puy et morne, Aigues-Mortes, Caudebec, ponts, gués et confluents, Ingrandes, Ingrannes et les frontières gauloises ; et les mots gaulois cachés dans les noms de lieux les plus courants : Nogent, Nanteuil, Nanterre, Mediolanum, l'if d'Embrun et de York, le chêne de Darvoy, le « grand sanctuaire » de Vernantes. 115 questions et leurs fiches.</p>
     <p class="muted">version 0.5.3 · 8 QCM · 115 questions · 5 fiches de révision · niveau culture générale · licence CC-BY-NC-SA-4.0</p>
   </div>
-  <a class="get" href="Abbon-etymologie-0.5.3.qcm" download>Télécharger <span class="muted-on-button">61 Ko</span></a>
+  <div class="actions">
+    <a class="get" href="Abbon-etymologie-0.5.3.qcm" download>Télécharger <span class="muted-on-button">61 Ko</span></a>
+    <button type="button" class="copy" data-file="Abbon-etymologie-0.5.3.qcm" aria-label="Copier le lien de Étymologie : curiosités méconnues">Copier le lien</button>
+  </div>
 </li>
 </ul>
 
-<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé.
-Mis à jour le 1 décembre 2026.</footer>
+<footer>Pour installer un questionnaire : dans Abbon, <em>Administration › Importer</em>, puis choisir le fichier <code>.qcm</code> téléchargé,
+ou coller son adresse (bouton <em>Copier le lien</em>).
+Mis à jour le 2 décembre 2026.</footer>
+<script>
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button.copy');
+  if (!b) return;
+  const url = new URL(b.dataset.file, location.href).href;
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch {
+    const t = document.createElement('textarea');
+    t.value = url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+    document.body.appendChild(t); t.select();
+    try { ok = document.execCommand('copy'); } catch {}
+    t.remove();
+  }
+  b.textContent = ok ? 'Lien copié' : 'Copie impossible';
+  setTimeout(() => { b.textContent = 'Copier le lien'; }, 2000);
+  if (!ok) window.prompt('Adresse du fichier :', url);
+});
+</script>
 </body>
 </html>
