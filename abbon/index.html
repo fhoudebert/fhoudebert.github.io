@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Abbon — QCM hors ligne</title>
+<meta name="description" content="Abbon : application libre de QCM hors ligne, questionnaires à télécharger, atelier de formules, clavier grec. Free offline quiz app, quiz files, formula workshop, Greek keyboard.">
+<title>Abbon — QCM hors ligne / offline quizzes</title>
 <style>
   :root { color-scheme: light dark; --fg: #1f2a1c; --muted: #5b6656; --bg: #f7f8f4; --card: #fff; --line: #d9dfd2; --accent: #2b6a2b; }
   @media (prefers-color-scheme: dark) { :root { --fg: #e6ece1; --muted: #a9b4a3; --bg: #141812; --card: #1d231a; --line: #343d30; --accent: #7cc57a; } }
@@ -16,17 +17,27 @@
   li { padding: .7rem .9rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); margin-bottom: .6rem; }
   li a { font-weight: 600; font-size: 1.05rem; }
   .muted { color: var(--muted); }
+  .en { display: block; color: var(--muted); font-size: .92rem; }
+  footer { margin-top: 2rem; font-size: .9rem; color: var(--muted); }
 </style>
 </head>
 <body>
 <nav><a href="../">fhoudebert.github.io</a> › <span aria-current="page">Abbon</span></nav>
 <h1>Abbon — QCM hors ligne</h1>
-<p class="intro">Abbon est une application libre de QCM qui fonctionne sans connexion, sous Linux, Windows, macOS et Android : entraînement avec correction immédiate, examens chronométrés, boîte de révision, fiches de révision.</p>
+<p class="intro">🇫🇷 Abbon est une application libre de QCM qui fonctionne sans connexion, sous Linux, Windows, macOS et Android : entraînement avec correction immédiate, examens chronométrés, boîte de révision, fiches de révision.</p>
+<p class="intro" lang="en">🇬🇧 Abbon is a free quiz app that works offline on Linux, Windows, macOS and Android: practice with instant feedback, timed exams, spaced-repetition box, revision sheets.</p>
 <ul>
-  <li><a href="questionnaires/">Questionnaires</a> <span class="muted">— fichiers <code>.qcm</code> à importer dans Abbon, classés par langue et par rubrique</span></li>
-  <li><a href="atelier/">Atelier de formules</a> <span class="muted">— écrire une formule de maths ou de chimie et la coller dans Word, LibreOffice, en LaTeX ou en image (page utilisable hors ligne)</span></li>
-  <li><a href="https://github.com/fhoudebert/Abbon/releases">Télécharger l’application</a> <span class="muted">— dernières versions sur GitHub</span></li>
-  <li><a href="https://github.com/fhoudebert/Abbon">Code source</a> <span class="muted">— signaler un problème, proposer un questionnaire</span></li>
+  <li><a href="questionnaires/">Questionnaires</a> <span class="muted">— fichiers <code>.qcm</code> à importer dans Abbon, classés par langue et par rubrique</span>
+    <span class="en" lang="en">Quizzes — <code>.qcm</code> files to import into Abbon, sorted by language and topic</span></li>
+  <li><a href="atelier/">Atelier de formules</a> <span class="muted">— écrire une formule de maths ou de chimie et la coller dans Word, LibreOffice, en LaTeX ou en image (page utilisable hors ligne)</span>
+    <span class="en" lang="en">Formula workshop — write a maths or chemistry formula and paste it into Word, LibreOffice, LaTeX or as an image (works offline)</span></li>
+  <li><a href="clavier-grec/">Clavier grec</a> <span class="muted">— écrire du grec ancien avec esprits, accents et iota souscrit, puis le copier (page utilisable hors ligne)</span>
+    <span class="en" lang="en">Greek keyboard — type Ancient Greek with breathings, accents and iota subscript, then copy it (works offline)</span></li>
+  <li><a href="https://github.com/fhoudebert/Abbon/releases">Télécharger l’application</a> <span class="muted">— dernières versions sur GitHub</span>
+    <span class="en" lang="en">Download the app — latest releases on GitHub</span></li>
+  <li><a href="https://github.com/fhoudebert/Abbon">Code source</a> <span class="muted">— signaler un problème, proposer un questionnaire</span>
+    <span class="en" lang="en">Source code — report a problem, suggest a quiz</span></li>
 </ul>
+<footer>Logiciel libre, licence MIT · <span lang="en">Free software, MIT licence</span></footer>
 </body>
 </html>
